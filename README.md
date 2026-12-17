@@ -7,9 +7,9 @@
 ###  👨‍💻 Сейчас я...
 
 - 🎸 Довожу до ума своего Telegram‑бота для загрузки музыки **[Bocchi Downloader](https://github.com/YaroslavGrud/Bocchi-Downloader)**
-- 🤖 Изучаю автоматизацию с Python и контейнеризацию
-- 🔍 Исследую **Telegram Bot API**, **asyncio**, **Linux**
+- 🔍 Исследую Linux
 - 🎮️ Обожаю играть в [OSU!](https://osu.ppy.sh/users/37548070) и Zenless Zone Zero
+- 🛩️ Осваиваю пилотирование в симуляторах Liftoff и VelociDrone
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="25"> Мои проекты
 
@@ -31,15 +31,33 @@
 </table>
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="25"> Стек технологий
+
 <div align="center">
   
 | Языки / скрипты | Веб / фронтенд | Платформы / ОС |
 | :---: | :---: | :---: |
 | <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" height="45"></a> <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://skillicons.dev/icons?i=powershell" height="45"></a> <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="45"></a> | <a href="https://nginx.org/"><img src="https://skillicons.dev/icons?i=nginx" height="45"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="45"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="45"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="45"></a> | <a href="https://ubuntu.com/"><img src="https://skillicons.dev/icons?i=ubuntu" height="45"></a> <a href="https://www.microsoft.com/en-us/windows"><img src="https://skillicons.dev/icons?i=windows" height="45"></a> <a href="https://www.raspberrypi.org/"><img src="https://skillicons.dev/icons?i=raspberrypi" height="45"></a> <a href="https://www.android.com/"><img src="https://raw.githubusercontent.com/YaroslavGrud/YaroslavGrud/Yaroslav_grud/Android%20Icon.svg" height="45"></a> |
 
-| Автоматизация | Среда | Интеграции | Разное / Хобби |
-| :---: | :---: | :---: | :---: |
-| <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="45"></a> <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" height="45"></a> | <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="45"></a> <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="45"></a> <a href="https://www.jetbrains.com/pycharm/"><img src="https://skillicons.dev/icons?i=pycharm" height="45"></a> | <a href="https://music.yandex.ru/"><img src="https://raw.githubusercontent.com/YaroslavGrud/YaroslavGrud/30dd248832b187e7e47ac2fb0ef2c661ba274815/yandex_music_icon_ru_circle.svg" height="50" style="margin:0 4px;"></a> <a href="https://core.telegram.org/bots/api"><img src="https://raw.githubusercontent.com/YaroslavGrud/YaroslavGrud/refs/heads/Yaroslav_grud/telegram.svg" height="45" style="margin:0 4px;"></a> | <a href="https://osu.ppy.sh/users/37548070"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Osu%21_Logo_2016.svg" height="45" alt="Osu!"></a> <a href="https://zenless.hoyoverse.com"><img src="https://upload-os-bbs.hoyolab.com/upload/2022/06/13/100427891/e8dd8dccf42ef711a7636f8acb2e88a1_1247066826655080311.png?x-oss-process=image%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" height="45" alt="Zenless Zone Zero"></a>|
+<table>
+  <tr>
+    <th colspan="2">Автоматизация</th>
+    <th colspan="3">Среда</th>
+    <th colspan="2">Интеграции</th>
+    <th colspan="3">Разное / Хобби</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="45"></a></td>
+    <td align="center"><a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" height="45"></a></td>
+    <td align="center"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="45"></a></td>
+    <td align="center"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="45"></a></td>
+    <td align="center"><a href="https://www.jetbrains.com/pycharm/"><img src="https://skillicons.dev/icons?i=pycharm" height="45"></a></td>
+    <td align="center"><a href="https://music.yandex.ru/"><img src="https://raw.githubusercontent.com/YaroslavGrud/YaroslavGrud/30dd248832b187e7e47ac2fb0ef2c661ba274815/yandex_music_icon_ru_circle.svg" height="50"></a></td>
+    <td align="center"><a href="https://core.telegram.org/bots/api"><img src="https://raw.githubusercontent.com/YaroslavGrud/YaroslavGrud/refs/heads/Yaroslav_grud/telegram.svg" height="45"></a></td>
+    <td align="center"><a href="https://osu.ppy.sh/users/37548070"><img src="https://raw.githubusercontent.com/StalkerBocchi/StalkerBocchi/refs/heads/Yaroslav_grud/Osu!_Logo_2016.png" height="45" alt="Osu!"></a></td>
+    <td align="center"><a href="https://zenless.hoyoverse.com"><img src="https://upload-os-bbs.hoyolab.com/upload/2022/06/13/100427891/e8dd8dccf42ef711a7636f8acb2e88a1_1247066826655080311.png?x-oss-process=image%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70" height="45" alt="Zenless Zone Zero"></a></td>
+    <td align="center"><a href="https://www.liftoff-game.com/"><img src="https://raw.githubusercontent.com/StalkerBocchi/StalkerBocchi/refs/heads/Yaroslav_grud/logo_liftoff.png" height="45" alt="Liftoff"></a></td>
+  </tr>
+</table>
 
 </div>
 
